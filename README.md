@@ -75,7 +75,7 @@ flood-area-segmentation/
 │   ├── predictions.png     # Sample validation predictions
 │   └── sample.png          # Sample image–mask pair from dataset
 ├── notebooks/              # Jupyter notebooks (primary work)
-│   └── MP_YU_Persson.ipynb # Main notebook
+│   └── MP8_Yu_Persson.ipynb # Main notebook
 ├── src/                    # Python source code
 ├── requirements.txt        # Python dependencies
 ├── README.md
@@ -116,7 +116,7 @@ Pillow
 
 ### Training
 
-Open and run `MP_Yu_Persson.ipynb` end-to-end in Jupyter or Google Colab.
+Open and run `notebooks/MP8_Yu_Persson.ipynb` end-to-end in Jupyter or Google Colab.
 
 The notebook will:
 1. Download the dataset via `kagglehub`
@@ -127,7 +127,7 @@ The notebook will:
 6. Generate and display all prediction visualizations
 
 ```bash
-jupyter notebook MP_Yu_Persson.ipynb
+jupyter notebook notebooks/MP8_Yu_Persson.ipynb
 ```
 
 Or open in **Google Colab** (recommended for GPU access if not on local GPU):  
